@@ -3,7 +3,7 @@ import { useState, useEffect } from 'react';
 import { collection, addDoc, updateDoc, deleteDoc, doc, onSnapshot, query, orderBy } from 'firebase/firestore';
 import { db } from '../../config/firebase';
 import { BlogPost, FormData, ADMIN_PASSWORD, INITIAL_FORM_DATA } from '../../types/blog';
-import { useAIBlogSearch, useBlogScrollSequence } from '../../hooks';
+import { useAIBlogSearch, useBlogScrollSequence, useDebouncedValue, useThrottledValue } from '../../hooks';
 import { BlogFilters } from '../blog/BlogFilters';
 import { BlogPostList } from '../blog/BlogPostList';
 import { BlogForm } from '../blog/BlogForm';
@@ -81,8 +81,15 @@ export function BlogSection() {
     return () => unsubscribe();
   }, []);
 
+  // Debounce: wait until typing pauses. Throttle: cap how often the search runs
+  // (each run may call the AI endpoint), so fast typing never fires a burst of work.
+  const debouncedSearchTerm = useDebouncedValue(searchTerm, 300);
+  const throttledSearchTerm = useThrottledValue(debouncedSearchTerm, 800);
+
   // Filter posts based on search, category, and date with AI-powered search
   useEffect(() => {
+    let cancelled = false;
+
     const applyFilters = async () => {
       let filtered = posts;
 
@@ -96,10 +103,13 @@ export function BlogSection() {
         filtered = filtered.filter(post => post.date === selectedDate);
       }
 
-      // Apply search (with AI enhancement if enabled)
-      if (searchTerm) {
-        filtered = await searchPosts(filtered, searchTerm, useAISearch);
+      // Apply search on the debounced + throttled term (AI enhancement if enabled)
+      if (throttledSearchTerm) {
+        filtered = await searchPosts(filtered, throttledSearchTerm, useAISearch);
       }
+
+      // Ignore results from a search that has since been superseded
+      if (cancelled) return;
 
       // Sort by date
       filtered.sort((a, b) => {
@@ -112,7 +122,11 @@ export function BlogSection() {
     };
 
     applyFilters();
-  }, [posts, searchTerm, selectedCategory, selectedDate, searchPosts, useAISearch]);
+
+    return () => {
+      cancelled = true;
+    };
+  }, [posts, throttledSearchTerm, selectedCategory, selectedDate, searchPosts, useAISearch]);
 
   // Firebase operations
   const handleSavePost = async (data: FormData) => {

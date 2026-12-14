@@ -3,6 +3,8 @@ export { useReAnimate } from './useReAnimate';
 export { useLikesDislikes } from './useLikesDisikes';
 export { useCommentCount } from './useCommentCount';
 export { useAIBlogSearch } from './useAIBlogSearch';
+export { useDebouncedValue } from './useDebouncedValue';
+export { useThrottledValue } from './useThrottledValue';
 export { useScrollTrigger } from './useScrollTrigger';
 export { useHeroScrollSequence } from './useHeroScrollSequence';
 export { useAboutScrollSequence } from './useAboutScrollSequence';
