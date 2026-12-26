@@ -157,7 +157,7 @@
       "title": "Work Experience Overview",
       "questions": ["What is Kofi's work experience?", "Where has Kofi worked?", "What jobs has Kofi had?", "Tell me about his work history"],
       "keywords": ["experience", "work", "jobs", "career", "history", "employment"],
-      "answer": "Kofi did an internship at Intuivo OÜ in Berlin, Germany, from September 2025 to March 2026, while studying Software Engineering. Earlier, he was a Frontend Developer at theSOFTtribe Ltd. in Greater Accra, Ghana, from March 2022 to July 2023. Alongside this, he works independently as a software developer and tech content creator, building web and AI applications and sharing programming tutorials on YouTube.",
+      "answer": "Kofi did an internship at Intuivo OÜ in Berlin, Germany, from September 2025 to March 2026, while studying Software Engineering. Earlier, he was a Frontend Developer at theSOFTtribe Ltd. in Greater Accra, Ghana, from March 2022 to July 2023. He has 3 years of professional and independent experience. Alongside this, he works independently as a software developer and tech content creator, building web and AI applications and sharing programming tutorials on YouTube.",
       "source": "src/data/background.ts (professionalExperience)",
       "relatedEntries": ["experience-intuivo", "experience-thesoftribe"]
     },
