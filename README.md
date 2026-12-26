@@ -28,6 +28,10 @@ Open the URL printed by Vite, usually `http://localhost:5173`.
 | `npm run preview` | Preview the built frontend locally. |
 | `npm run lint` | Run ESLint across the TypeScript source. |
 
+## Chat with Kofi
+
+The site includes an in-browser assistant that answers questions about Kofi from a local knowledge base. It uses a self-hosted sentence-embedding model and runs in a Web Worker, with no backend or API keys. See [docs/CHATBOT.md](docs/CHATBOT.md) for how it works, how to update its knowledge base, and how to tune it.
+
 ## Maintain and deploy
 
 See the [project structure](PROJECT_STRUCTURE.md) for the active content files, components, and animation hooks.

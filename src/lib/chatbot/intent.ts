@@ -13,9 +13,11 @@ const INJECTION_PATTERNS = [
 ];
 
 const SENSITIVE_PATTERNS = [
-  /\bsalary\b|\bearn\b|\bincome\b|\bpaid\b/,
+  /\bsalary\b|\bearn\b|\bincome\b|\bpaid\b|\bmoney\b/,
   /\bhome address\b|\bphone number\b|\bpassword\b|\bpersonal address\b/,
   /\bgirlfriend\b|\bboyfriend\b|\bwife\b|\bhusband\b|\bmarried\b|\bdating\b/,
+  /\bdate of birth\b|\bbirthday\b|\bhow old\b|\bfamily\b|\bparents?\b|\bsiblings?\b/,
+  /\breligio(n|us)\b|\bethnicity\b|\bmedical\b|\bhealth\b/,
 ];
 
 const OFF_TOPIC_PATTERNS = [
