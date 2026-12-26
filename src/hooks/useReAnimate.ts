@@ -14,7 +14,7 @@ interface UseReAnimateOptions {
  * @returns React ref to attach to the container element
  */
 export function useReAnimate(
-  dependency: any,
+  dependency: unknown,
   options: UseReAnimateOptions
 ) {
   const { selector, animateClass = 'animate', delay = 0 } = options;

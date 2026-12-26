@@ -111,8 +111,8 @@ export default function BinaryRain3D() {
           const depthOpacity = 0.3 + (char.z + 100) / 200 * 0.5;
 
           // Color gradient from teal to blue based on z-depth
-          let colorHue = 180 + ((char.z + 100) / 200) * 40; // 180-220 (teal to blue)
-          let colorStr = `hsla(${colorHue}, 70%, 45%, ${depthOpacity})`;
+          const colorHue = 180 + ((char.z + 100) / 200) * 40; // 180-220 (teal to blue)
+          const colorStr = `hsla(${colorHue}, 70%, 45%, ${depthOpacity})`;
 
           // Draw character
           ctx.font = `bold ${size}px monospace`;

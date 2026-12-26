@@ -117,8 +117,8 @@ export default function FloatingAchievements() {
           const depthOpacity = 0.2 + (achievement.z + 100) / 200 * 0.45;
 
           // Color gradient from amber to gold based on z-depth
-          let colorHue = 45 + ((achievement.z + 100) / 200) * 15; // 45-60 (amber to gold)
-          let colorStr = `hsla(${colorHue}, 85%, 50%, ${depthOpacity})`;
+          const colorHue = 45 + ((achievement.z + 100) / 200) * 15; // 45-60 (amber to gold)
+          const colorStr = `hsla(${colorHue}, 85%, 50%, ${depthOpacity})`;
 
           // Draw achievement text
           ctx.font = `600 ${size}px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif`;

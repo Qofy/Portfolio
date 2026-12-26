@@ -117,8 +117,8 @@ export default function FloatingTechKeywords() {
           const depthOpacity = 0.25 + (keyword.z + 100) / 200 * 0.4;
 
           // Color gradient from teal to blue based on z-depth
-          let colorHue = 190 + ((keyword.z + 100) / 200) * 30; // 190-220
-          let colorStr = `hsla(${colorHue}, 65%, 50%, ${depthOpacity})`;
+          const colorHue = 190 + ((keyword.z + 100) / 200) * 30; // 190-220
+          const colorStr = `hsla(${colorHue}, 65%, 50%, ${depthOpacity})`;
 
           // Draw keyword
           ctx.font = `500 ${size}px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif`;
