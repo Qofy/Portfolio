@@ -3,7 +3,7 @@ import '../../styles/components/ExperienceSection.scss';
 const experiences = [
   {
     company: 'Intuivo OÜ',
-    role: 'Frontend Engineer',
+    role: 'Software Engineering Intern',
     period: 'Sep 2025 - Mar 2026',
     description: 'Building responsive frontend applications with React, Next.js, Svelte, and TypeScript'
   },

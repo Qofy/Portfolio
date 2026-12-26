@@ -29,9 +29,9 @@ export const seniorHCourses = {
 export const professionalExperience = [
   {
     company: "Intuivo OÜ",
-    role: "Software Engineer",
+    role: "Software Engineering Intern",
     location: "Berlin, Germany",
-    period: "Sep 2025 – May 2026",
+    period: "Sep 2025 – Mar 2026",
     responsibilities: [
       "Developed and maintained responsive web applications using modern frontend technologies.",
       "Designed and implemented user interfaces with React, Next.js, and Svelte, focusing on performance and usability.",

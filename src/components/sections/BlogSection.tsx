@@ -3,7 +3,7 @@ import { useState, useEffect } from 'react';
 import { collection, addDoc, updateDoc, deleteDoc, doc, onSnapshot, query, orderBy } from 'firebase/firestore';
 import { db } from '../../config/firebase';
 import { BlogPost, FormData, ADMIN_PASSWORD, INITIAL_FORM_DATA } from '../../types/blog';
-import { useAIBlogSearch, useBlogScrollSequence, useDebouncedValue, useThrottledValue } from '../../hooks';
+import { useBlogSearch, useBlogScrollSequence, useDebouncedValue, useThrottledValue } from '../../hooks';
 import { BlogFilters } from '../blog/BlogFilters';
 import { BlogPostList } from '../blog/BlogPostList';
 import { BlogForm } from '../blog/BlogForm';
@@ -31,9 +31,7 @@ export function BlogSection() {
 
   const sectionRef = useBlogScrollSequence(filteredPosts);
 
-  // AI Search hook
-  const { searchPosts, isSearching: isAISearching } = useAIBlogSearch();
-  const [useAISearch, setUseAISearch] = useState(false);
+  const { searchPosts } = useBlogSearch();
 
   // Check admin status on mount
   useEffect(() => {
@@ -81,8 +79,8 @@ export function BlogSection() {
     return () => unsubscribe();
   }, []);
 
-  // Debounce: wait until typing pauses. Throttle: cap how often the search runs
-  // (each run may call the AI endpoint), so fast typing never fires a burst of work.
+  // Debounce: wait until typing pauses. Throttle: cap how often the search runs,
+  // so fast typing never triggers a burst of filtering work.
   const debouncedSearchTerm = useDebouncedValue(searchTerm, 300);
   const throttledSearchTerm = useThrottledValue(debouncedSearchTerm, 800);
 
@@ -103,10 +101,7 @@ export function BlogSection() {
         filtered = filtered.filter(post => post.date === selectedDate);
       }
 
-      // Apply search on the debounced + throttled term (AI enhancement if enabled)
-      if (throttledSearchTerm) {
-        filtered = await searchPosts(filtered, throttledSearchTerm, useAISearch);
-      }
+      filtered = searchPosts(filtered, throttledSearchTerm);
 
       // Ignore results from a search that has since been superseded
       if (cancelled) return;
@@ -126,7 +121,7 @@ export function BlogSection() {
     return () => {
       cancelled = true;
     };
-  }, [posts, throttledSearchTerm, selectedCategory, selectedDate, searchPosts, useAISearch]);
+  }, [posts, throttledSearchTerm, selectedCategory, selectedDate, searchPosts]);
 
   // Firebase operations
   const handleSavePost = async (data: FormData) => {
@@ -251,9 +246,6 @@ export function BlogSection() {
             setSelectedCategory={setSelectedCategory}
             selectedDate={selectedDate}
             setSelectedDate={setSelectedDate}
-            useAISearch={useAISearch}
-            setUseAISearch={setUseAISearch}
-            isAISearching={isAISearching}
           />
         </div>
 

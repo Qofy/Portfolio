@@ -1,7 +1,9 @@
 import '../../styles/components/Navigation.scss';
 import { ArrowUpRight, Menu, X } from 'lucide-react';
-import { useEffect, useState } from 'react';
-import { ChatBox } from './ChatBox';
+import { lazy, Suspense, useEffect, useState } from 'react';
+
+// The chat and its model load only when a visitor opens it.
+const ChatBox = lazy(() => import('./ChatBox').then((module) => ({ default: module.ChatBox })));
 import { ThemeLamp } from './ThemeLamp';
 import { getSectionAnchor } from '../../utils/sectionAnchor';
 
@@ -22,6 +24,7 @@ function findSection(id: string) {
 export function Navigation() {
   const [activeSection, setActiveSection] = useState('hero');
   const [chatOpen, setChatOpen] = useState(false);
+  const [chatMounted, setChatMounted] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   // Resolve deep links after ScrollTrigger has wrapped the pinned sections.
@@ -116,7 +119,10 @@ export function Navigation() {
           <ThemeLamp />
           <button
             className="cta-button"
-            onClick={() => setChatOpen(true)}
+            onClick={() => {
+              setChatMounted(true);
+              setChatOpen(true);
+            }}
           >
             Chat with Kofi <ArrowUpRight size={18} />
           </button>
@@ -154,7 +160,11 @@ export function Navigation() {
         </div>
       )}
 
-      <ChatBox isOpen={chatOpen} onClose={() => setChatOpen(false)} />
+      {chatMounted && (
+        <Suspense fallback={null}>
+          <ChatBox isOpen={chatOpen} onClose={() => setChatOpen(false)} />
+        </Suspense>
+      )}
     </nav>
   );
 }

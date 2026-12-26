@@ -143,50 +143,6 @@
     }
   }
 
-  .ai-search-toggle {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 32px;
-    height: 32px;
-    background: transparent;
-    border: 1px solid var(--theme-border, #e0e0e0);
-    border-radius: 6px;
-    cursor: pointer;
-    color: var(--theme-muted, #999);
-    transition: all 0.3s ease;
-    flex-shrink: 0;
-
-    &:hover:not(:disabled) {
-      border-color: #e93f5b;
-      color: var(--theme-accent-text, #e93f5b);
-      background: var(--theme-tint, #fff5f7);
-    }
-
-    &.active {
-      background: #e93f5b;
-      border-color: #e93f5b;
-      color: white;
-    }
-
-    &.loading {
-      animation: spin 1s linear infinite;
-    }
-
-    &:disabled {
-      opacity: 0.5;
-      cursor: not-allowed;
-    }
-  }
-}
-
-@keyframes spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
 }
 
 .new-post-btn {

@@ -64,7 +64,6 @@ const skillsData = [
       'Claude',
       'GitHub Copilot',
       'ChatGPT',
-      'Ollama',
       'AI Integration'
     ]
   }
