@@ -17,15 +17,35 @@ export function AboutSection() {
         <div className="about-content">
           <div className="about-text">
             <p>
-              I'm a Frontend Engineer with 2-3 years of hands-on experience building user-focused web applications. React, Next.js, and TypeScript are my core tools — I own the entire frontend journey from design to production, create responsive interfaces that delight users, and use AI tools to ship faster without compromising quality.
+              Hi, I'm Kofi Agyekum Safo, a Software Engineering graduate based in Germany, with a passion for building meaningful digital experiences, exploring emerging technologies, and transforming ideas into real-world solutions.
             </p>
 
             <p>
-              I approach every project with a focus on clean code, scalable architecture, and exceptional user experiences. My philosophy centers on building performant, accessible interfaces that users love and developers maintain easily. I'm committed to delivering solutions that work reliably across all devices and browsers.
+              I hold a bachelor's degree in Software Engineering from the University of Europe for Applied Sciences. My professional experience and personal projects span modern web development, artificial intelligence, API integration, and software architecture, with a strong focus on creating intuitive, scalable, and user-friendly applications.
             </p>
 
             <p>
-              Beyond code, I'm driven by continuous learning, collaborative problem-solving, and a passion for creating digital products that truly matter. I thrive in environments where technical excellence and user satisfaction go hand-in-hand.
+              As a developer, I primarily work with React, Next.js, TypeScript, JavaScript, and Python. However, my curiosity extends beyond traditional software development. I actively explore artificial intelligence, machine learning, embedded systems, electronics, robotics, and game development.
+            </p>
+
+            <p>
+              Beyond building software, I am also a YouTube content creator. I share my knowledge, development journey, practical programming concepts, and experiences building real-world applications with modern technologies and AI-powered development tools. I believe knowledge becomes more valuable when it is shared.
+            </p>
+
+            <p>
+              I am equally passionate about entrepreneurship and developing technology-driven solutions that address everyday challenges, particularly within Africa's growing digital economy.
+            </p>
+
+            <p>
+              For me, technology is more than a profession. It is a tool for creativity, innovation, education, and positive change.
+            </p>
+
+            <p>
+              I am continuously learning, experimenting, and challenging myself to become a better engineer, creator, and problem solver.
+            </p>
+
+            <p className="about-goal">
+              <strong>My goal is not simply to write code, but to build solutions that matter, share what I learn, and create a lasting impact.</strong>
             </p>
 
             <p className="focus-intro">
@@ -36,13 +56,13 @@ export function AboutSection() {
               <li>TypeScript for robust, type-safe code</li>
               <li>Responsive design and CSS mastery</li>
               <li>State management with Redux and Context</li>
-              <li>AI-assisted development with Claude and Copilot</li>
+              <li>AI-assisted development with Claude and Codex</li>
             </ul>
           </div>
 
           <div className="about-stats">
             <div className="stat">
-              <div className="stat-number">2-3</div>
+              <div className="stat-number">3</div>
               <div className="stat-label">Years of Experience</div>
             </div>
             <div className="stat">

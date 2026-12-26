@@ -81,13 +81,11 @@ export function HeroSection() {
         </div>
 
         <div className="hero-left">
-          <h2 className="hero-title">Frontend Engineer</h2>
+          <h2 className="hero-title">Software Engineer. Creator. Innovator.</h2>
           <p className="hero-bio">
-            I'm Kofi Safo Agyekum — a Frontend Engineer specializing in React, Next.js,
-            and modern web development. I build responsive,
-            user-focused web applications with clean code,
-            scalable architectures, and exceptional user experiences.
+            Building digital experiences, exploring emerging technologies, and empowering others through knowledge.
           </p>
+          <p className="hero-tagline">Build. Learn. Teach. Innovate.</p>
         </div>
 
         <div className="hero-center">

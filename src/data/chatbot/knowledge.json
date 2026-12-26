@@ -12,8 +12,8 @@
         "What does Kofi do?",
         "What kind of developer is Kofi?"
       ],
-      "keywords": ["Kofi", "Kofi Agyekum", "Kofi Safo Agyekum", "about", "frontend engineer", "background"],
-      "answer": "Kofi Safo Agyekum is a Frontend Engineer who specializes in React, Next.js, and modern web development. He builds responsive, user-focused web applications with clean code, scalable architectures, and strong user experiences. His About section states he has 2-3 years of hands-on experience.",
+      "keywords": ["Kofi", "Kofi Agyekum", "Kofi Safo Agyekum", "about", "software engineer", "creator", "innovator", "background"],
+      "answer": "Kofi Agyekum Safo is a Software Engineering graduate based in Germany. He holds a bachelor's degree in Software Engineering from the University of Europe for Applied Sciences. He works mainly with React, Next.js, TypeScript, JavaScript, and Python, and builds intuitive, scalable web applications. He also explores AI, machine learning, embedded systems, robotics, and game development, and is a YouTube content creator who shares programming knowledge. He describes himself as a Software Engineer, Creator, and Innovator. He is also interested in entrepreneurship and technology-driven solutions for everyday challenges, particularly in Africa's growing digital economy. His motto is Build. Learn. Teach. Innovate.",
       "source": "src/components/sections/HeroSection.tsx, src/components/sections/AboutSection.tsx",
       "relatedEntries": ["skills-overview", "experience-overview"]
     },
@@ -147,8 +147,8 @@
       "category": "skills",
       "title": "Tools and AI-Assisted Development",
       "questions": ["What tools does Kofi use?", "Does Kofi use AI tools?", "What development tools does he know?"],
-      "keywords": ["tools", "Git", "GitHub", "GitLab", "Vite", "Cypress", "Docker", "AI", "Claude", "Copilot", "prompt engineering"],
-      "answer": "Kofi uses Git (GitHub and GitLab), Vite, Cypress for end-to-end testing, basic Docker, Linux and macOS, and command-line tools. He uses AI-assisted development tools, including Claude and GitHub Copilot, for prompt engineering, implementation, and debugging.",
+      "keywords": ["tools", "Git", "GitHub", "GitLab", "Vite", "Cypress", "Docker", "AI", "Claude", "Codex", "prompt engineering"],
+      "answer": "Kofi uses Git (GitHub and GitLab), Vite, Cypress for end-to-end testing, basic Docker, Linux and macOS, and command-line tools. He uses AI-assisted development tools, including Claude and OpenAI Codex, for prompt engineering, implementation, and debugging.",
       "source": "src/data/skillsData.ts, src/components/sections/AboutSection.tsx"
     },
     {

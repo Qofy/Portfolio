@@ -63,7 +63,7 @@ const skillsData = [
     category: 'AI & Productivity',
     skills: [
       'Claude',
-      'GitHub Copilot',
+      'OpenAI Codex',
       'ChatGPT',
       'AI Integration'
     ]
