@@ -23,7 +23,7 @@ Component styles live in `src/styles/components/`. The section components import
 
 [`BlogSection`](src/components/sections/BlogSection.tsx) subscribes to posts in Firestore and manages filtering, editing, and reader state. [`BlogForm`](src/components/blog/BlogForm.tsx) uses Tiptap to save article content as HTML, which [`BlogReader`](src/components/blog/BlogReader.tsx) renders. Comments and reactions are stored in separate collections. See the [Firestore guide](FIRESTORE_RULES.md).
 
-[`useAIBlogSearch`](src/hooks/useAIBlogSearch.ts) can ask Ollama for keywords, then rank the posts already loaded in the browser. If keyword extraction fails, it searches using the original query. The chat assistant and blog search share the same [Ollama endpoint](OLLAMA_SETUP.md).
+[`useBlogSearch`](src/hooks/useBlogSearch.ts) scores the posts already loaded in the browser by title, tags, excerpt, category, and content. [`useDebouncedValue`](src/hooks/useDebouncedValue.ts) and [`useThrottledValue`](src/hooks/useThrottledValue.ts) control how often the search runs while typing.
 
 ## Scroll behavior
 

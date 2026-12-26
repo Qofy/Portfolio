@@ -9,9 +9,9 @@ const backgroundData = [
   {
     type: 'education',
     title: 'Bachelor in Software Engineering',
-    institution: 'University Of Europe For Apllied Science',
+    institution: 'University of Europe for Applied Science',
     period: 'Completed',
-    description: 'Studied Software Enginerring with focus on software engineering and web development.',
+    description: 'Studied Software Engineering with focus on software engineering and web development.',
     certificateImage: degreeCertificate
   },
   // {

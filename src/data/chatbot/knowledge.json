@@ -1,0 +1,299 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "about-kofi",
+      "category": "about",
+      "title": "About Kofi",
+      "questions": [
+        "Who is Kofi?",
+        "Who is Kofi Agyekum?",
+        "Tell me about Kofi",
+        "What does Kofi do?",
+        "What kind of developer is Kofi?"
+      ],
+      "keywords": ["Kofi", "Kofi Agyekum", "Kofi Safo Agyekum", "about", "frontend engineer", "background"],
+      "answer": "Kofi Safo Agyekum is a Frontend Engineer who specializes in React, Next.js, and modern web development. He builds responsive, user-focused web applications with clean code, scalable architectures, and strong user experiences. His About section states he has 2-3 years of hands-on experience.",
+      "source": "src/components/sections/HeroSection.tsx, src/components/sections/AboutSection.tsx",
+      "relatedEntries": ["skills-overview", "experience-overview"]
+    },
+    {
+      "id": "location",
+      "category": "about",
+      "title": "Location",
+      "questions": ["Where is Kofi based?", "Where does Kofi live?", "What country is Kofi in?"],
+      "keywords": ["based", "location", "live", "Hamburg", "Germany"],
+      "answer": "Kofi is based in Hamburg, Germany.",
+      "source": "src/components/sections/Hero.tsx"
+    },
+    {
+      "id": "education-degree",
+      "category": "education",
+      "title": "Bachelor in Software Engineering",
+      "questions": [
+        "What is Kofi's education?",
+        "Where did Kofi study?",
+        "What degree does Kofi have?",
+        "Does Kofi have a university degree?",
+        "What did Kofi study at university?"
+      ],
+      "keywords": ["education", "degree", "university", "bachelor", "software engineering", "study"],
+      "answer": "Kofi studied Software Engineering at the University of Europe for Applied Science, with a focus on software engineering and web development.",
+      "source": "src/components/sections/BackgroundSection.tsx",
+      "relatedEntries": ["university-coursework"]
+    },
+    {
+      "id": "university-coursework",
+      "category": "education",
+      "title": "University Coursework",
+      "questions": [
+        "What courses did Kofi take?",
+        "Which subjects were in his degree?",
+        "What modules did he study?",
+        "Did Kofi study AI or machine learning?"
+      ],
+      "keywords": ["courses", "modules", "subjects", "semester", "Python", "AI", "machine learning", "cloud", "IT security"],
+      "answer": "Kofi's degree included Programming (Python), Computer Architecture, Software Engineering, Mathematics and Statistics, Business English, Management Fundamentals, Big Data Analysis, Start-up Management, Parallel Programming, Back-end Development, Digital and Media Communication, IT Platforms, Cloud Computing and Distributed Systems, Operating Systems, Software Quality Assurance, GUI Design and Web Optimization, Artificial Intelligence, Frontend Development, IT Agile, Corporate Management, Machine Learning and Smart Systems, and IT Security.",
+      "source": "src/data/background.ts (uniCourses)",
+      "relatedEntries": ["education-degree"]
+    },
+    {
+      "id": "certifications-overview",
+      "category": "certifications",
+      "title": "Certifications Overview",
+      "questions": [
+        "What certifications does Kofi have?",
+        "Which courses has Kofi completed?",
+        "Does Kofi have any certificates?"
+      ],
+      "keywords": ["certifications", "certificates", "Udemy", "courses", "completed"],
+      "answer": "Kofi holds three Udemy certifications: Django Fullstack Web Development (2026), The Ultimate React Course (2025), and Next.js & React - The Complete Guide (2026).",
+      "source": "src/components/sections/BackgroundSection.tsx",
+      "relatedEntries": ["cert-django", "cert-react-ultimate", "cert-nextjs-react"]
+    },
+    {
+      "id": "cert-django",
+      "category": "certifications",
+      "title": "Django Fullstack Web Development",
+      "questions": ["Does Kofi have a Django certification?", "Is Kofi certified in Django?", "What Django training has Kofi completed?"],
+      "keywords": ["Django", "fullstack", "Udemy", "certification"],
+      "answer": "Kofi completed the Django Fullstack Web Development certification on Udemy in 2026. It covers full-stack web development using the Django framework.",
+      "source": "src/components/sections/BackgroundSection.tsx"
+    },
+    {
+      "id": "cert-react-ultimate",
+      "category": "certifications",
+      "title": "The Ultimate React Course",
+      "questions": ["Has Kofi completed a React course?", "Is Kofi certified in React?", "What React course did Kofi take?"],
+      "keywords": ["React", "Redux", "Udemy", "Ultimate React Course"],
+      "answer": "Kofi completed The Ultimate React Course on Udemy in 2025. It is an advanced course covering React, Next.js, Redux, and modern web development practices.",
+      "source": "src/components/sections/BackgroundSection.tsx"
+    },
+    {
+      "id": "cert-nextjs-react",
+      "category": "certifications",
+      "title": "Next.js & React - The Complete Guide",
+      "questions": ["Has Kofi completed a Next.js course?", "Is Kofi certified in Next.js?", "What Next.js course did Kofi take?"],
+      "keywords": ["Next.js", "React", "Udemy", "Maximilian Schwarzmüller", "complete guide"],
+      "answer": "Kofi completed Next.js & React - The Complete Guide on Udemy in 2026. The course, by Maximilian Schwarzmüller, covers modern full-stack development with Next.js and React.",
+      "source": "src/components/sections/BackgroundSection.tsx"
+    },
+    {
+      "id": "skills-overview",
+      "category": "skills",
+      "title": "Technical Skills Overview",
+      "questions": [
+        "What are Kofi's skills?",
+        "What technologies does he work with?",
+        "What is his technical expertise?",
+        "What is his tech stack?",
+        "What frameworks can he use?",
+        "What technical skills does Kofi have?"
+      ],
+      "keywords": ["skills", "technologies", "stack", "expertise", "frameworks", "tools"],
+      "answer": "Kofi's technical skills include programming languages (JavaScript, TypeScript with Zod, Python), frontend development (React, Next.js, Redux, Tailwind CSS, SCSS, HTML and CSS), backend development (Node.js, Express.js, Prisma, Django REST Framework, Firebase), auth and integrations (Clerk, Lucia Auth, Axios, React Query, Formik), tools (Git, Docker basics, Vite, Cypress), and AI-assisted development.",
+      "source": "src/data/skillsData.ts",
+      "relatedEntries": ["skills-programming-languages", "skills-frontend", "skills-backend", "skills-tools-ai"]
+    },
+    {
+      "id": "skills-programming-languages",
+      "category": "skills",
+      "title": "Programming Languages",
+      "questions": ["Which programming languages does Kofi know?", "What languages does he code in?", "Does Kofi know Python?"],
+      "keywords": ["programming", "languages", "JavaScript", "TypeScript", "Python", "Zod"],
+      "answer": "Kofi works with JavaScript, TypeScript (with Zod for validation), and Python.",
+      "source": "src/data/skillsData.ts"
+    },
+    {
+      "id": "skills-frontend",
+      "category": "skills",
+      "title": "Frontend Development",
+      "questions": ["What frontend technologies does Kofi use?", "Which frontend frameworks does Kofi know?", "Does Kofi know React?", "What is Kofi's frontend experience?"],
+      "keywords": ["frontend", "React", "Next.js", "Redux", "Context API", "Tailwind", "SCSS", "HTML", "CSS"],
+      "answer": "For frontend development Kofi works with React (hooks, components, and state management), the Context API, Redux and Redux Toolkit, Next.js (SSR, SSG, API routes, and routing), Tailwind CSS, SCSS, and HTML and CSS.",
+      "source": "src/data/skillsData.ts"
+    },
+    {
+      "id": "skills-backend",
+      "category": "skills",
+      "title": "Backend Development",
+      "questions": ["What backend technologies does Kofi know?", "Does Kofi do backend development?", "Which backend frameworks does he use?"],
+      "keywords": ["backend", "Node.js", "Express", "Prisma", "Django", "REST", "Firebase", "AWS S3", "Cloudinary", "JWT"],
+      "answer": "Kofi's backend work includes Node.js, Express.js, Prisma, JWT authentication, Django REST Framework, REST API development, Firebase, AWS S3, and Cloudinary.",
+      "source": "src/data/skillsData.ts"
+    },
+    {
+      "id": "skills-tools-ai",
+      "category": "skills",
+      "title": "Tools and AI-Assisted Development",
+      "questions": ["What tools does Kofi use?", "Does Kofi use AI tools?", "What development tools does he know?"],
+      "keywords": ["tools", "Git", "GitHub", "GitLab", "Vite", "Cypress", "Docker", "AI", "Claude", "Copilot", "prompt engineering"],
+      "answer": "Kofi uses Git (GitHub and GitLab), Vite, Cypress for end-to-end testing, basic Docker, Linux and macOS, and command-line tools. He uses AI-assisted development tools, including Claude and GitHub Copilot, for prompt engineering, implementation, and debugging.",
+      "source": "src/data/skillsData.ts, src/components/sections/AboutSection.tsx"
+    },
+    {
+      "id": "experience-overview",
+      "category": "experience",
+      "title": "Work Experience Overview",
+      "questions": ["What is Kofi's work experience?", "Where has Kofi worked?", "What jobs has Kofi had?", "Tell me about his work history"],
+      "keywords": ["experience", "work", "jobs", "career", "history", "employment"],
+      "answer": "Kofi did an internship at Intuivo OÜ in Berlin, Germany, from September 2025 to March 2026, while studying Software Engineering. Earlier, he was a Frontend Developer at theSOFTtribe Ltd. in Greater Accra, Ghana, from March 2022 to July 2023.",
+      "source": "src/data/background.ts (professionalExperience)",
+      "relatedEntries": ["experience-intuivo", "experience-thesoftribe"]
+    },
+    {
+      "id": "experience-intuivo",
+      "category": "internships",
+      "title": "Internship at Intuivo OÜ",
+      "questions": ["Did Kofi do an internship?", "Where did Kofi do his internship?", "What did Kofi do at Intuivo?"],
+      "keywords": ["internship", "Intuivo", "Berlin", "React", "Next.js", "Svelte", "Cypress", "GitLab"],
+      "answer": "Kofi did an internship at Intuivo OÜ, a Berlin-based team of software architects and product builders, from September 2025 to March 2026. He developed and maintained responsive web applications with React, Next.js, and Svelte, worked with RESTful APIs and backend services, automated end-to-end testing with Cypress, and used Git and GitLab for version control and code reviews.",
+      "source": "src/data/background.ts (professionalExperience)"
+    },
+    {
+      "id": "experience-thesoftribe",
+      "category": "experience",
+      "title": "theSOFTtribe Ltd.",
+      "questions": ["What did Kofi do at theSOFTtribe?", "Where did Kofi work in Ghana?", "Was Kofi a frontend developer in Ghana?"],
+      "keywords": ["theSOFTtribe", "Ghana", "Accra", "frontend developer", "TypeScript", "on-site"],
+      "answer": "Kofi was a Frontend Developer at theSOFTtribe Ltd. in Greater Accra, Ghana, from March 2022 to July 2023. He built computerized business application systems and frontend interfaces with TypeScript, and worked on client-facing products alongside senior engineers. He completed 1.5 years of full-time, on-site work.",
+      "source": "src/data/background.ts (professionalExperience)"
+    },
+    {
+      "id": "projects-overview",
+      "category": "projects",
+      "title": "Projects Overview",
+      "questions": ["What projects has Kofi built?", "Show me Kofi's projects", "What has he worked on?", "List his portfolio projects"],
+      "keywords": ["projects", "portfolio", "built", "case studies", "work"],
+      "answer": "Kofi's main case-study projects are Afriqnet (a streaming platform), FirePup (a food community and recipe platform), NutriScan (a nutrition tracking app), HexaShop (an e-commerce platform), and this portfolio. He has also built Kanta (a marketplace), Job Pilot AI, FX-Checker, BrowserUI, and InternTracker.",
+      "source": "src/data/projectCaseStudies.ts, src/components/sections/ProjectsSection.tsx",
+      "relatedEntries": ["project-afriqnet", "project-firepup", "project-nutriscan", "project-hexashop", "project-kanta", "project-portfolio", "projects-other"]
+    },
+    {
+      "id": "project-afriqnet",
+      "category": "projects",
+      "title": "Afriqnet",
+      "questions": ["What is Afriqnet?", "Tell me about Afriqnet", "What did Kofi build for Afriqnet?", "What technologies were used in Afriqnet?"],
+      "keywords": ["Afriqnet", "streaming", "African films", "movies", "Next.js", "Firebase", "Django"],
+      "answer": "Afriqnet is a movie streaming platform that gives affordable access to African and international films. Kofi led its frontend architecture and implementation, including responsive UI components, Firebase authentication, real-time search and filtering, a video streaming interface with progress tracking, and API integration. It was built with Next.js, Redux Toolkit, Django REST Framework, Firebase, AWS S3, and React Query. Live at afriqnet-ten.vercel.app.",
+      "source": "src/data/projectCaseStudies.ts",
+      "relatedEntries": ["projects-overview"]
+    },
+    {
+      "id": "project-firepup",
+      "category": "projects",
+      "title": "FirePup",
+      "questions": ["What is FirePup?", "Tell me about FirePup", "What did Kofi build for FirePup?", "What is the FirePup project?"],
+      "keywords": ["FirePup", "recipes", "food", "community", "social", "Cloudinary"],
+      "answer": "FirePup is a community food platform where users post, share, and discover meals and recipes from around the world. Kofi built the entire frontend, including the community feed with infinite scroll, user profiles, recipe posting with image uploads, search and discovery, and social features such as likes, comments, and saves. It was built with Next.js, React, Cloudinary, Tailwind CSS, and SCSS. Live at firepup.vercel.app/community.",
+      "source": "src/data/projectCaseStudies.ts",
+      "relatedEntries": ["projects-overview"]
+    },
+    {
+      "id": "project-nutriscan",
+      "category": "projects",
+      "title": "NutriScan",
+      "questions": ["What is NutriScan?", "Tell me about NutriScan", "What did Kofi build for NutriScan?", "What technologies were used for NutriScan?"],
+      "keywords": ["NutriScan", "nutrition", "diet", "health", "Canvas API", "Chart.js", "Redux", "Django"],
+      "answer": "NutriScan is an AI-powered health assistant that helps patients track and evaluate their dietary food prescriptions. Kofi architected the React and Next.js frontend, built a food scanning interface with the Canvas API, designed a nutrition dashboard with charts, implemented Redux state management, and integrated the Django REST API. It was built with React, Next.js, Redux Toolkit, Django REST API, Cloudinary, Chart.js, and TypeScript. Live at nutri-scan-murex.vercel.app.",
+      "source": "src/data/projectCaseStudies.ts",
+      "relatedEntries": ["projects-overview"]
+    },
+    {
+      "id": "project-hexashop",
+      "category": "projects",
+      "title": "HexaShop",
+      "questions": ["What is HexaShop?", "Tell me about HexaShop", "What did Kofi build for HexaShop?", "What technologies were used for HexaShop?"],
+      "keywords": ["HexaShop", "e-commerce", "fashion", "shopping", "checkout", "Redux", "React Query"],
+      "answer": "HexaShop is a full-stack e-commerce platform for browsing, buying, and tracking fashion items for men, women, and kids. Kofi designed and built it from concept to deployment, including Redux Toolkit for cart, favorites, and checkout state, React Query for product data, a multi-step checkout, order tracking, and purchase history. It was built with Next.js 16, TypeScript, Redux Toolkit, React Query, Tailwind CSS, Formik, and Yup. Live at hexashop-theta.vercel.app. Kofi also has a second HexaShop project, which he later renamed Kanta.",
+      "source": "src/data/projectCaseStudies.ts",
+      "relatedEntries": ["projects-overview"]
+    },
+    {
+      "id": "project-portfolio",
+      "category": "projects",
+      "title": "Personal Portfolio",
+      "questions": ["What is this portfolio built with?", "How was Kofi's portfolio made?", "What technologies is the portfolio built with?"],
+      "keywords": ["portfolio", "React", "React Router", "SCSS", "Vite", "website"],
+      "answer": "This portfolio is built with React, React Router, SCSS, and Vite, with a mobile-first responsive design. Kofi designed and built it from concept to deployment, and it is live at kofiagye.com.",
+      "source": "src/data/projectCaseStudies.ts",
+      "relatedEntries": ["projects-overview"]
+    },
+    {
+      "id": "project-kanta",
+      "category": "projects",
+      "title": "Kanta",
+      "questions": ["What is Kanta?", "Tell me about Kanta", "Is Kanta related to HexaShop?", "What is the Kanta marketplace?"],
+      "keywords": ["Kanta", "marketplace", "buy and sell", "HexaShop", "e-commerce", "renamed"],
+      "answer": "Kanta is an online marketplace for buying and selling products, with secure transactions and a user-friendly interface. It is Kofi's second HexaShop project, which he later renamed Kanta.",
+      "source": "src/components/sections/ProjectsSection.tsx",
+      "relatedEntries": ["project-hexashop", "projects-overview"]
+    },
+    {
+      "id": "projects-other",
+      "category": "projects",
+      "title": "Other Projects",
+      "questions": ["What other projects has Kofi made?", "Tell me about Job Pilot AI", "What is FX-Checker?", "What is InternTracker?", "What is BrowserUI?"],
+      "keywords": ["Job Pilot AI", "FX-Checker", "exchange rate", "BrowserUI", "InternTracker", "intern"],
+      "answer": "Other projects on the portfolio include Job Pilot AI (an AI job recommendation and career guidance platform), FX-Checker (a real-time foreign exchange rate checker), BrowserUI (a browser extensions manager dashboard), and InternTracker (a student internship tracking system).",
+      "source": "src/components/sections/ProjectsSection.tsx",
+      "relatedEntries": ["projects-overview"]
+    },
+    {
+      "id": "contact",
+      "category": "contact",
+      "title": "Contact",
+      "questions": ["How can I contact Kofi?", "What is Kofi's email?", "How do I reach him?", "Can I hire Kofi?"],
+      "keywords": ["contact", "email", "reach", "hire", "message"],
+      "answer": "You can email Kofi at safokofi888@gmail.com, or reach him on LinkedIn or GitHub using the links on this website.",
+      "source": "src/components/sections/Hero.tsx"
+    },
+    {
+      "id": "social-links",
+      "category": "social",
+      "title": "Social Profiles",
+      "questions": ["What is Kofi's GitHub?", "Does Kofi have a LinkedIn?", "Where can I find Kofi's code?", "What social media is Kofi on?"],
+      "keywords": ["GitHub", "LinkedIn", "social", "code", "repositories", "profile"],
+      "answer": "Kofi's GitHub profile is github.com/Qofy, where his project repositories are. His LinkedIn profile is linkedin.com/in/kofi-agyekum-870569298.",
+      "source": "src/components/sections/Hero.tsx"
+    },
+    {
+      "id": "resume",
+      "category": "contact",
+      "title": "CV / Resume",
+      "questions": ["Can I see Kofi's CV?", "Does Kofi have a resume?", "Where can I download Kofi's CV?"],
+      "keywords": ["CV", "resume", "download", "PDF"],
+      "answer": "Kofi's CV is available as a PDF on this website at /Kofi_Safo_Agyekum_CV.pdf.",
+      "source": "public/Kofi_Safo_Agyekum_CV.pdf"
+    },
+    {
+      "id": "greeting",
+      "category": "conversation",
+      "title": "Greeting",
+      "questions": ["hi", "hello", "hey", "good morning", "how are you"],
+      "keywords": ["hi", "hello", "hey", "greeting"],
+      "answer": "Hi! I'm Kofi's portfolio assistant. I can answer questions about his background, education, skills, experience, and projects.",
+      "source": "Assistant greeting"
+    }
+  ]
+}

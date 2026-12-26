@@ -1,6 +1,6 @@
 # Kofi Agyekum’s Portfolio
 
-A single-page portfolio built with React, TypeScript, Vite, Sass, and GSAP. It includes project details, a Firestore-backed blog with comments and reactions, and an Ollama-powered chat assistant and blog search.
+A single-page portfolio built with React, TypeScript, Vite, Sass, and GSAP. It includes project details, a Firestore-backed blog with comments and reactions, and blog search.
 
 ## Run locally
 
@@ -17,22 +17,25 @@ Fill in the `VITE_FIREBASE_*` values in `.env` from your Firebase web app config
 npm run dev
 ```
 
-Open the URL printed by Vite, usually `http://localhost:5173`. To enable chat and AI-assisted search, add `OLLAMA_API` to `.env` and run `npm run dev:api` in a second terminal. See the [Ollama guide](OLLAMA_SETUP.md) for endpoint configuration and troubleshooting.
+Open the URL printed by Vite, usually `http://localhost:5173`.
 
 ## Common commands
 
 | Command | Purpose |
 | --- | --- |
 | `npm run dev` | Start the Vite development server. |
-| `npm run dev:api` | Start the local Express chat proxy on port 3001. |
 | `npm run build` | Run TypeScript checks and build the site into `dist/`. |
 | `npm run preview` | Preview the built frontend locally. |
 | `npm run lint` | Run ESLint across the TypeScript source. |
+
+## Chat with Kofi
+
+The site includes an in-browser assistant that answers questions about Kofi from a local knowledge base. It uses a self-hosted sentence-embedding model and runs in a Web Worker, with no backend or API keys. See [docs/CHATBOT.md](docs/CHATBOT.md) for how it works, how to update its knowledge base, and how to tune it.
 
 ## Maintain and deploy
 
 See the [project structure](PROJECT_STRUCTURE.md) for the active content files, components, and animation hooks.
 
-Set the `VITE_FIREBASE_*` values in the build environment when deploying. Vite embeds `VITE_*` values in the browser bundle. Keep the Ollama API key in the server environment.
+Set the `VITE_FIREBASE_*` values in the build environment when deploying. Vite embeds `VITE_*` values in the browser bundle.
 
-Vercel serves the chat endpoint from `api/chat.ts`. The Docker image serves the static build from `dist/`. The Docker Compose environment applies at container runtime, so passing `VITE_*` values there does not configure the build. Chat on a static host requires a backend serving `/api/chat` on the same origin.
+The Docker image serves the static build from `dist/`. The Docker Compose environment applies at container runtime, so passing `VITE_*` values there does not configure the build.

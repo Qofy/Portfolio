@@ -274,7 +274,7 @@ export const projectCaseStudies: CaseStudy[] = [
   featured: true
 },
   {
-    id: 4,
+    id: 5,
     title: "Personal Portfolio",
     tagline: "Professional Showcase & Digital Resume",
     description: "A personal portfolio showcasing my background, experience, projects, and professional journey—built with clean design and performance optimization.",
