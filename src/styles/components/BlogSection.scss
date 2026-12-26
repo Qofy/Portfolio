@@ -937,6 +937,22 @@
   font-size: 1.1rem;
 }
 
+.blog-retry-btn {
+  margin-top: 1rem;
+  padding: 0.5rem 1.25rem;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+
+  &:hover,
+  &:focus-visible {
+    opacity: 0.8;
+  }
+}
+
 .blog-reader-roll {
   position: relative;
   width: 100%;

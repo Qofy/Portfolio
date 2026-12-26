@@ -10,11 +10,16 @@ import { BlogPostList } from '../blog/BlogPostList';
 import { BlogForm } from '../blog/BlogForm';
 import { BlogReader } from '../blog/BlogReader';
 import { BlogHeader } from '../blog/BlogHeader';
+import { BlogStatus, type BlogLoadStatus } from '../blog/BlogStatus';
+
+const LOAD_TIMEOUT_MS = 15000;
 
 export function BlogSection() {
   // State for posts
   const [posts, setPosts] = useState<BlogPost[]>([]);
   const [filteredPosts, setFilteredPosts] = useState<BlogPost[]>([]);
+  const [loadStatus, setLoadStatus] = useState<BlogLoadStatus>('loading');
+  const [reloadKey, setReloadKey] = useState(0);
 
   // State for filters
   const [searchTerm, setSearchTerm] = useState('');
@@ -42,14 +47,21 @@ export function BlogSection() {
     }
   }, []);
 
-  // Load posts from Firestore in real-time
+  // Load posts from Firestore in real-time. Retry re-subscribes by changing reloadKey.
+  // Firestore does not report an error when the network is down, so a timeout
+  // switches to the error message. Posts that arrive later still replace it.
   useEffect(() => {
+    setLoadStatus('loading');
     const postsRef = collection(db, 'blogPosts');
     const postsQuery = query(postsRef, orderBy('date', 'desc'));
+    const timeout = window.setTimeout(() => setLoadStatus('error'), LOAD_TIMEOUT_MS);
 
     const unsubscribe = onSnapshot(
       postsQuery,
       (snapshot) => {
+        // Offline, Firestore first sends an empty cached result. Keep waiting for the server.
+        if (snapshot.empty && snapshot.metadata.fromCache) return;
+        window.clearTimeout(timeout);
         const loadedPosts: BlogPost[] = [];
         snapshot.forEach((docSnap) => {
           const data = docSnap.data();
@@ -71,14 +83,20 @@ export function BlogSection() {
           });
         });
         setPosts(loadedPosts);
+        setLoadStatus('ready');
       },
       (error) => {
+        window.clearTimeout(timeout);
         console.error('Error loading posts:', error);
+        setLoadStatus('error');
       }
     );
 
-    return () => unsubscribe();
-  }, []);
+    return () => {
+      window.clearTimeout(timeout);
+      unsubscribe();
+    };
+  }, [reloadKey]);
 
   // Debounce: wait until typing pauses. Throttle: cap how often the search runs,
   // so fast typing never triggers a burst of filtering work.
@@ -251,13 +269,17 @@ export function BlogSection() {
           />
         </div>
 
-        <BlogPostList
-          posts={filteredPosts}
-          isAdmin={isAdmin}
-          onViewPost={setViewingPostId}
-          onEditPost={handleEditPost}
-          onDeletePost={handleDeletePost}
-        />
+        {loadStatus === 'ready' ? (
+          <BlogPostList
+            posts={filteredPosts}
+            isAdmin={isAdmin}
+            onViewPost={setViewingPostId}
+            onEditPost={handleEditPost}
+            onDeletePost={handleDeletePost}
+          />
+        ) : (
+          <BlogStatus status={loadStatus} onRetry={() => setReloadKey((key) => key + 1)} />
+        )}
 
         {showForm && (
           <BlogForm
