@@ -1,6 +1,6 @@
 import '../../styles/components/HeroSection.scss';
 import { SectionMesh } from '../common/SectionMesh';
-import { Github, Linkedin, Mail, Contact } from 'lucide-react';
+import { Github, Linkedin, Mail, Contact, Youtube } from 'lucide-react';
 import profileImg from '../../images/profile2.png';
 import { useEffect, useRef } from 'react';
 import { useScrollTrigger } from '../../hooks';
@@ -8,6 +8,7 @@ import { useScrollTrigger } from '../../hooks';
 const socialLinks = [
   { icon: Github, label: 'GitHub', href: 'https://github.com/Qofy' },
   { icon: Linkedin, label: 'LinkedIn', href: 'https://www.linkedin.com/in/kofi-agyekum-870569298/' },
+  { icon: Youtube, label: 'YouTube', href: 'https://www.youtube.com/channel/UC2wutgsRVPHNv533I1ZCK7w' },
   { icon: Mail, label: 'Gmail', href: 'mailto:safokofi888@gmail.com' },
   { icon: Contact, label: 'Contact', href: 'tel:+4917647089256' },
 ];

@@ -3,32 +3,40 @@ import { SectionMesh } from '../common/SectionMesh';
 
 const skillsData = [
   {
-    category: 'Frontend',
+    category: 'Frontend Engineering',
     skills: [
       'React',
       'Next.js',
       'TypeScript',
-      'JavaScript (ES6+)',
+      'JavaScript',
+      'HTML5',
+      'CSS3',
       'Tailwind CSS',
       'SCSS',
-      'HTML/CSS',
-      'TanStack Query',
-      'React Query',
+      'Shadcn/UI'
+    ]
+  },
+  {
+    category: 'State Management & Data Fetching',
+    skills: [
       'Redux Toolkit',
-      'Shadcn/UI',
+      'Context API',
+      'TanStack Query',
       'Axios',
+      'Zod',
       'Formik'
     ]
   },
   {
-    category: 'Data & APIs',
+    category: 'Backend & Databases',
     skills: [
+      'Python',
+      'Django',
+      'Node.js',
       'REST APIs',
-      'GraphQL',
       'Firebase',
-      'Firestore',
-      'Real-time Databases',
-      'Data Fetching & Caching'
+      'Supabase',
+      'PostgreSQL'
     ]
   },
   {
@@ -41,31 +49,28 @@ const skillsData = [
     ]
   },
   {
-    category: 'Tools & Platforms',
+    category: 'Development & Deployment',
     skills: [
       'Git',
       'GitHub',
       'GitLab',
-      'VS Code',
       'Docker',
-      'CI/CD',
       'Vercel',
-      'Fly.io',
+      'CI/CD',
       'AWS',
-      'AWS S3',
+      'Bun',
       'npm',
-      'pnpm',
-      'bun',
-      'Jira'
+      'pnpm'
     ]
   },
   {
-    category: 'AI & Productivity',
+    category: 'AI & Emerging Technologies',
     skills: [
-      'Claude',
-      'OpenAI Codex',
-      'ChatGPT',
-      'AI Integration'
+      'AI Integration',
+      'Transformers.js',
+      'AI-assisted Development',
+      'Claude Code',
+      'OpenAI Codex'
     ]
   }
 ];

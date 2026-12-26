@@ -111,8 +111,8 @@
         "What technical skills does Kofi have?"
       ],
       "keywords": ["skills", "technologies", "stack", "expertise", "frameworks", "tools"],
-      "answer": "Kofi's technical skills include programming languages (JavaScript, TypeScript with Zod, Python), frontend development (React, Next.js, Redux, Tailwind CSS, SCSS, HTML and CSS), backend development (Node.js, Express.js, Prisma, Django REST Framework, Firebase), auth and integrations (Clerk, Lucia Auth, Axios, React Query, Formik), tools (Git, Docker basics, Vite, Cypress), and AI-assisted development.",
-      "source": "src/data/skillsData.ts",
+      "answer": "Kofi's skills span frontend engineering (React, Next.js, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, SCSS, and Shadcn/UI), state management and data fetching (Redux Toolkit, Context API, TanStack Query, Axios, Zod, and Formik), backend and databases (Python, Django, Node.js, REST APIs, Firebase, Supabase, and PostgreSQL), testing and quality (Cypress, Jest, unit and integration testing), development and deployment (Git, GitHub, GitLab, Docker, Vercel, CI/CD, AWS, Bun, npm, and pnpm), and AI and emerging technologies (AI integration, Transformers.js, AI-assisted development, Claude Code, and OpenAI Codex).",
+      "source": "src/components/sections/SkillsSection.tsx",
       "relatedEntries": ["skills-programming-languages", "skills-frontend", "skills-backend", "skills-tools-ai"]
     },
     {
@@ -120,36 +120,36 @@
       "category": "skills",
       "title": "Programming Languages",
       "questions": ["Which programming languages does Kofi know?", "What languages does he code in?", "Does Kofi know Python?"],
-      "keywords": ["programming", "languages", "JavaScript", "TypeScript", "Python", "Zod"],
-      "answer": "Kofi works with JavaScript, TypeScript (with Zod for validation), and Python.",
-      "source": "src/data/skillsData.ts"
+      "keywords": ["programming", "languages", "JavaScript", "TypeScript", "Python", "HTML", "CSS"],
+      "answer": "Kofi works with JavaScript, TypeScript, and Python. He also writes HTML5, CSS3, and SCSS for markup and styling.",
+      "source": "src/components/sections/SkillsSection.tsx"
     },
     {
       "id": "skills-frontend",
       "category": "skills",
       "title": "Frontend Development",
       "questions": ["What frontend technologies does Kofi use?", "Which frontend frameworks does Kofi know?", "Does Kofi know React?", "What is Kofi's frontend experience?"],
-      "keywords": ["frontend", "React", "Next.js", "Redux", "Context API", "Tailwind", "SCSS", "HTML", "CSS"],
-      "answer": "For frontend development Kofi works with React (hooks, components, and state management), the Context API, Redux and Redux Toolkit, Next.js (SSR, SSG, API routes, and routing), Tailwind CSS, SCSS, and HTML and CSS.",
-      "source": "src/data/skillsData.ts"
+      "keywords": ["frontend", "React", "Next.js", "Redux", "Context API", "Tailwind", "SCSS", "HTML", "CSS", "Shadcn", "TanStack", "Formik", "Zod"],
+      "answer": "For frontend engineering Kofi works with React, Next.js, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, SCSS, and Shadcn/UI. For state management and data fetching he uses Redux Toolkit, the Context API, TanStack Query, Axios, Zod, and Formik.",
+      "source": "src/components/sections/SkillsSection.tsx"
     },
     {
       "id": "skills-backend",
       "category": "skills",
       "title": "Backend Development",
       "questions": ["What backend technologies does Kofi know?", "Does Kofi do backend development?", "Which backend frameworks does he use?"],
-      "keywords": ["backend", "Node.js", "Express", "Prisma", "Django", "REST", "Firebase", "AWS S3", "Cloudinary", "JWT"],
-      "answer": "Kofi's backend work includes Node.js, Express.js, Prisma, JWT authentication, Django REST Framework, REST API development, Firebase, AWS S3, and Cloudinary.",
-      "source": "src/data/skillsData.ts"
+      "keywords": ["backend", "Node.js", "Python", "Django", "REST", "Firebase", "Supabase", "PostgreSQL", "database"],
+      "answer": "Kofi's backend and database work includes Python, Django, Node.js, REST APIs, Firebase, Supabase, and PostgreSQL.",
+      "source": "src/components/sections/SkillsSection.tsx"
     },
     {
       "id": "skills-tools-ai",
       "category": "skills",
       "title": "Tools and AI-Assisted Development",
       "questions": ["What tools does Kofi use?", "Does Kofi use AI tools?", "What development tools does he know?"],
-      "keywords": ["tools", "Git", "GitHub", "GitLab", "Vite", "Cypress", "Docker", "AI", "Claude", "Codex", "prompt engineering"],
-      "answer": "Kofi uses Git (GitHub and GitLab), Vite, Cypress for end-to-end testing, basic Docker, Linux and macOS, and command-line tools. He uses AI-assisted development tools, including Claude and OpenAI Codex, for prompt engineering, implementation, and debugging.",
-      "source": "src/data/skillsData.ts, src/components/sections/AboutSection.tsx"
+      "keywords": ["tools", "Git", "GitHub", "GitLab", "Docker", "Vercel", "AWS", "Cypress", "Jest", "AI", "Claude", "Codex", "Transformers.js", "prompt engineering"],
+      "answer": "Kofi tests with Cypress and Jest, including unit and integration testing. His development and deployment tools include Git, GitHub, GitLab, Docker, Vercel, CI/CD, AWS, Bun, npm, and pnpm. For AI and emerging technologies he works with AI integration, Transformers.js, AI-assisted development, Claude Code, and OpenAI Codex.",
+      "source": "src/components/sections/SkillsSection.tsx, src/components/sections/AboutSection.tsx"
     },
     {
       "id": "experience-overview",
@@ -157,7 +157,7 @@
       "title": "Work Experience Overview",
       "questions": ["What is Kofi's work experience?", "Where has Kofi worked?", "What jobs has Kofi had?", "Tell me about his work history"],
       "keywords": ["experience", "work", "jobs", "career", "history", "employment"],
-      "answer": "Kofi did an internship at Intuivo OÜ in Berlin, Germany, from September 2025 to March 2026, while studying Software Engineering. Earlier, he was a Frontend Developer at theSOFTtribe Ltd. in Greater Accra, Ghana, from March 2022 to July 2023.",
+      "answer": "Kofi did an internship at Intuivo OÜ in Berlin, Germany, from September 2025 to March 2026, while studying Software Engineering. Earlier, he was a Frontend Developer at theSOFTtribe Ltd. in Greater Accra, Ghana, from March 2022 to July 2023. Alongside this, he works independently as a software developer and tech content creator, building web and AI applications and sharing programming tutorials on YouTube.",
       "source": "src/data/background.ts (professionalExperience)",
       "relatedEntries": ["experience-intuivo", "experience-thesoftribe"]
     },
@@ -167,7 +167,7 @@
       "title": "Internship at Intuivo OÜ",
       "questions": ["Did Kofi do an internship?", "Where did Kofi do his internship?", "What did Kofi do at Intuivo?"],
       "keywords": ["internship", "Intuivo", "Berlin", "React", "Next.js", "Svelte", "Cypress", "GitLab"],
-      "answer": "Kofi did an internship at Intuivo OÜ, a Berlin-based team of software architects and product builders, from September 2025 to March 2026. He developed and maintained responsive web applications with React, Next.js, and Svelte, worked with RESTful APIs and backend services, automated end-to-end testing with Cypress, and used Git and GitLab for version control and code reviews.",
+      "answer": "Kofi did a Software Engineering internship (frontend development) at Intuivo OÜ, a Berlin-based team of software architects and product builders, from September 2025 to March 2026. He developed responsive, reusable frontend components with TypeScript and modern JavaScript frameworks, integrated REST APIs, worked with backend services built with Node.js, NestJS, and Python, automated end-to-end testing with Cypress, and used Git, GitHub, and GitLab in a professional development environment.",
       "source": "src/data/background.ts (professionalExperience)"
     },
     {
@@ -273,8 +273,8 @@
       "category": "social",
       "title": "Social Profiles",
       "questions": ["What is Kofi's GitHub?", "Does Kofi have a LinkedIn?", "Where can I find Kofi's code?", "What social media is Kofi on?"],
-      "keywords": ["GitHub", "LinkedIn", "social", "code", "repositories", "profile"],
-      "answer": "Kofi's GitHub profile is github.com/Qofy, where his project repositories are. His LinkedIn profile is linkedin.com/in/kofi-agyekum-870569298.",
+      "keywords": ["GitHub", "LinkedIn", "YouTube", "social", "code", "repositories", "profile", "channel", "videos"],
+      "answer": "Kofi's GitHub profile is github.com/Qofy, where his project repositories are. His LinkedIn profile is linkedin.com/in/kofi-agyekum-870569298. He also runs a YouTube channel where he shares programming tutorials and development experiences: youtube.com/channel/UC2wutgsRVPHNv533I1ZCK7w.",
       "source": "src/components/sections/Hero.tsx"
     },
     {
