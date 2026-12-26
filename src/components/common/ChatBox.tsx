@@ -47,7 +47,7 @@ export function ChatBox({ isOpen, onClose }: { isOpen: boolean; onClose: () => v
           </div>
         </div>
 
-        {(!ready || chat.mode === 'keyword') && (
+        {!ready && (
           <p className="chatbox-status" role="status">{chat.statusText}</p>
         )}
 
