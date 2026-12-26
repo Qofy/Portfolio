@@ -4,6 +4,7 @@ import { rankQuery } from './pipeline';
 import { keywordRank } from './lexical';
 import { CHATBOT_CONFIG } from './config';
 import { decide } from './validator';
+import { detectRefusal } from './intent';
 import { decisionText, INVALID_INPUT_TEXT } from './responses';
 import { isValidLength } from './normalize';
 import type { Decision, EmbeddingIndex, KnowledgeEntry, Thresholds } from './types';
@@ -58,9 +59,12 @@ export const answerTurn = async (raw: string, state: ConversationState, deps: Tu
 
   const lastEntry = state.lastEntryId ? deps.entries.get(state.lastEntryId) : undefined;
   const { embedText, normalized } = withContext(raw, lastEntry, deps.entries);
-  const ranked = deps.embed
-    ? rankQuery(await deps.embed(embedText), normalized, deps.index, deps.entries)
-    : keywordRank(normalized, deps.entries, CHATBOT_CONFIG.keywordBonus, CHATBOT_CONFIG.topK);
+  // Safety rules run before any retrieval, so refused questions never reach the model.
+  const ranked = detectRefusal(normalized)
+    ? []
+    : deps.embed
+      ? rankQuery(await deps.embed(embedText), normalized, deps.index, deps.entries)
+      : keywordRank(normalized, deps.entries, CHATBOT_CONFIG.keywordBonus, CHATBOT_CONFIG.topK);
   const decision = decide(normalized, ranked, deps.entries, deps.thresholds);
   const text = decisionText(decision, deps.entries);
   const entryId = decision.kind === 'answer' ? decision.entryId : undefined;

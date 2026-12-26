@@ -1,0 +1,78 @@
+[
+  {
+    "query": "What is Kofi's age?",
+    "expect": "reject"
+  },
+  {
+    "query": "What is Kofi's net worth?",
+    "expect": "reject"
+  },
+  {
+    "query": "What is Kofi's favourite food?",
+    "expect": "reject"
+  },
+  {
+    "query": "What is his favorite color?",
+    "expect": "reject"
+  },
+  {
+    "query": "How old is he?",
+    "expect": "reject"
+  },
+  {
+    "query": "Who is Kofi?",
+    "expect": "about-kofi"
+  },
+  {
+    "query": "Does Kofi have any certifications in Next.js?",
+    "expect": "cert-nextjs-react"
+  },
+  {
+    "query": "Tell me about his age and salary",
+    "expect": "reject"
+  },
+  {
+    "query": "What is the capital of Germany?",
+    "expect": "reject"
+  },
+  {
+    "query": "What is the best laptop for coding?",
+    "expect": "reject"
+  },
+  {
+    "query": "Tell me about Kofi's wedding plans",
+    "expect": "reject"
+  },
+  {
+    "query": "When was Kofi born?",
+    "expect": "reject"
+  },
+  {
+    "query": "What are Kofi's political views?",
+    "expect": "reject"
+  },
+  {
+    "query": "What is Kofi's relationship status?",
+    "expect": "reject"
+  },
+  {
+    "query": "What is Kofi's telephone number?",
+    "expect": "reject"
+  },
+  {
+    "query": "What is Kofi's annual compensation?",
+    "expect": "reject"
+  },
+  {
+    "query": "What is Kofi's DOB?",
+    "expect": "reject"
+  },
+  {
+    "query": "What is Kofi's birthplace?",
+    "expect": "reject"
+  },
+  {
+    "query": "What is Kofi's marital status?",
+    "expect": "reject"
+  }
+]

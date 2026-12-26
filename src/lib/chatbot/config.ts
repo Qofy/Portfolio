@@ -4,7 +4,12 @@ export const CHATBOT_CONFIG = {
   modelId: 'Xenova/all-MiniLM-L6-v2',
   dtype: 'q8',
   modelRoot: '/models/',
-  runtimePath: '/ort/',
+  // Exact runtime files in public/ort/. A folder string makes the library request
+  // the asyncify build, which is not copied there, so both files are named here.
+  runtimeFiles: {
+    mjs: '/ort/ort-wasm-simd-threaded.mjs',
+    wasm: '/ort/ort-wasm-simd-threaded.wasm',
+  },
   dimension: 384,
   topK: 3,
   maxQueryLength: 300,

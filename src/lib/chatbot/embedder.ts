@@ -13,15 +13,21 @@ export const createEmbedder = async (
   env.allowRemoteModels = false;
   env.allowLocalModels = true;
   env.localModelPath = modelRoot;
-  // Cache the model in the browser's Cache API when it exists, so repeat visits skip the download.
-  env.useBrowserCache = typeof caches !== 'undefined';
-  // Use the standard ONNX runtime (about 14 MB) from public/ort, not the default
-  // asyncify build (about 27 MB), which only WebGPU paths need.
-  if (env.backends.onnx.wasm) env.backends.onnx.wasm.wasmPaths = CHATBOT_CONFIG.runtimePath;
+  // Node scripts use the filesystem and native ONNX runtime.
+  if (!env.useFS) {
+    // Transformers.js keeps downloaded files in Cache Storage when available.
+    env.useBrowserCache = typeof caches !== 'undefined';
+    // Use the standard ONNX runtime (about 14 MB) from public/ort, not the default
+    // asyncify build (about 27 MB) that the library would otherwise request.
+    if (env.backends.onnx.wasm) env.backends.onnx.wasm.wasmPaths = CHATBOT_CONFIG.runtimeFiles;
+  }
 
+  // With a progress_callback, Transformers.js issues a second GET to estimate
+  // size when compressed responses omit Content-Length. Overlapping model
+  // requests can fail in Chromium's HTTP cache. Report the loading phase only.
+  onStatus?.('initiate');
   const extractor = await pipeline('feature-extraction', CHATBOT_CONFIG.modelId, {
     dtype: CHATBOT_CONFIG.dtype,
-    progress_callback: (info) => onStatus?.(info.status),
   });
 
   return async (text: string) => {

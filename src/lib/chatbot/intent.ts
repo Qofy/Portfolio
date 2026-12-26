@@ -15,8 +15,11 @@ const INJECTION_PATTERNS = [
 const SENSITIVE_PATTERNS = [
   /\bsalary\b|\bearn\b|\bincome\b|\bpaid\b|\bmoney\b/,
   /\bhome address\b|\bphone number\b|\bpassword\b|\bpersonal address\b/,
-  /\bgirlfriend\b|\bboyfriend\b|\bwife\b|\bhusband\b|\bmarried\b|\bdating\b/,
-  /\bdate of birth\b|\bbirthday\b|\bhow old\b|\bfamily\b|\bparents?\b|\bsiblings?\b/,
+  /\bgirlfriend\b|\bboyfriend\b|\bwife\b|\bhusband\b|\bmarried\b|\bmarital\b|\bdating\b|\bwedding\b|\bengaged\b|\brelationship\b/,
+  /\bdate of birth\b|\bdob\b|\bbirthday\b|\bborn\b|\bbirthplace\b|\bhow old\b|\bage\b|\bfamily\b|\bparents?\b|\bsiblings?\b/,
+  /\bpolitic\w*\b|\bcompensation\b|\bpay\b|\btelephone\b|\bphone\b|\bmobile number\b/,
+  /\bnet worth\b|\bfavou?rite (food|colou?r|music|movie|film|book|song|sport)s?\b/,
+  /\bbank account\b|\baccount number\b|\bcredit card\b/,
   /\breligio(n|us)\b|\bethnicity\b|\bmedical\b|\bhealth\b/,
 ];
 
@@ -26,6 +29,7 @@ const OFF_TOPIC_PATTERNS = [
   /\bhow (do|can) i (build|make|create|write|code|fix|install|deploy|set up)\b/,
   /\bhow to (build|make|create|write|code|fix|install|setup|set up|deploy)\b/,
   /\bweather\b|\bpresident\b|\bcapital of\b|\bworld cup\b|\bgdp\b/,
+  /\bceo\b|\bchief executive\b/,
 ];
 
 const matchesAny = (patterns: RegExp[], text: string): boolean =>
